@@ -10,7 +10,7 @@ def normalize_priority(priority: str) -> str:
     return value if value in allowed else "medium"
 
 def clean_title(title: str) -> str:
-    """Clean a task title by removing extra whitespace and converting to title case."""
+    """Clean a task title by removing extra whitespace."""
     cleaned = title.strip()
     if not cleaned:
         raise ValueError("Title cannot be empty")
